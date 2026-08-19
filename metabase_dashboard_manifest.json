@@ -1,0 +1,40 @@
+{
+  "metabase_url": "http://127.0.0.1:3030",
+  "dashboard_id": 2,
+  "dashboard_name": "Jaya Jaya Institut - Student Success Monitor",
+  "database_id": 2,
+  "cards": [
+    {
+      "id": 40,
+      "name": "Total Mahasiswa"
+    },
+    {
+      "id": 41,
+      "name": "Dropout Rate"
+    },
+    {
+      "id": 42,
+      "name": "Graduation Rate"
+    },
+    {
+      "id": 43,
+      "name": "Approval Semester 1"
+    },
+    {
+      "id": 44,
+      "name": "Komposisi Status Mahasiswa"
+    },
+    {
+      "id": 45,
+      "name": "Program Studi dengan Dropout Tertinggi"
+    },
+    {
+      "id": 46,
+      "name": "Dropout menurut Risiko Finansial"
+    },
+    {
+      "id": 47,
+      "name": "Approval Semester 1 menurut Status"
+    }
+  ]
+}

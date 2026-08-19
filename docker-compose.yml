@@ -1,0 +1,15 @@
+services:
+  metabase:
+    image: metabase/metabase:v0.63.13
+    container_name: metabase
+    ports:
+      - "127.0.0.1:3000:3000"
+    working_dir: /app
+    environment:
+      MB_DB_TYPE: h2
+      MB_DB_FILE: /metabase.db/metabase.db
+      MB_ANON_TRACKING_ENABLED: "false"
+    volumes:
+      - ./metabase.db.mv.db:/metabase.db/metabase.db.mv.db
+      - ./data/processed/student_dashboard.db:/app/student_dashboard.db:ro
+    restart: "no"

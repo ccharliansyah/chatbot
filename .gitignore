@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.streamlit/secrets.toml
+data/raw/uci-697.zip
+.env
+.env.*
+!.env.example
+*.mv.db
+data/processed/*.db
+final-final/
+README copy*.md

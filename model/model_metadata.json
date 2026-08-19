@@ -1,0 +1,176 @@
+{
+  "generated_at_utc": "2026-08-19T09:11:14.763975+00:00",
+  "source_rows": 4424,
+  "source_features": 36,
+  "target_distribution": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "binary_dropout_rate": 0.3212025316455696,
+  "features": [
+    "Age at enrollment",
+    "Admission grade",
+    "Previous qualification (grade)",
+    "Application order",
+    "Daytime/evening attendance",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)"
+  ],
+  "split_sizes": {
+    "train": 3096,
+    "validation": 664,
+    "test": 664
+  },
+  "selected_model": "Random Forest",
+  "selected_threshold": 0.4100000000000002,
+  "validation_results": {
+    "Logistic Regression": {
+      "accuracy": 0.8599397590361446,
+      "precision_dropout": 0.7788018433179723,
+      "recall_dropout": 0.7897196261682243,
+      "f1_dropout": 0.7842227378190255,
+      "roc_auc": 0.9003219106957425,
+      "confusion_matrix": [
+        [
+          402,
+          48
+        ],
+        [
+          45,
+          169
+        ]
+      ],
+      "threshold": 0.48000000000000026
+    },
+    "Random Forest": {
+      "accuracy": 0.8569277108433735,
+      "precision_dropout": 0.759825327510917,
+      "recall_dropout": 0.8130841121495327,
+      "f1_dropout": 0.7855530474040632,
+      "roc_auc": 0.8979439252336449,
+      "confusion_matrix": [
+        [
+          395,
+          55
+        ],
+        [
+          40,
+          174
+        ]
+      ],
+      "threshold": 0.4100000000000002
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.8358433734939759,
+    "precision_dropout": 0.7096774193548387,
+    "recall_dropout": 0.8262910798122066,
+    "f1_dropout": 0.7635574837310195,
+    "roc_auc": 0.8991495164631544,
+    "confusion_matrix": [
+      [
+        379,
+        72
+      ],
+      [
+        37,
+        176
+      ]
+    ]
+  },
+  "defaults": {
+    "Age at enrollment": 20.0,
+    "Admission grade": 126.1,
+    "Previous qualification (grade)": 133.1,
+    "Application order": 1.0,
+    "Daytime/evening attendance": 1.0,
+    "Displaced": 1.0,
+    "Educational special needs": 0.0,
+    "Debtor": 0.0,
+    "Tuition fees up to date": 1.0,
+    "Gender": 0.0,
+    "Scholarship holder": 0.0,
+    "Curricular units 1st sem (enrolled)": 6.0,
+    "Curricular units 1st sem (evaluations)": 8.0,
+    "Curricular units 1st sem (approved)": 5.0,
+    "Curricular units 1st sem (grade)": 12.285714285714286,
+    "Curricular units 1st sem (without evaluations)": 0.0
+  },
+  "ranges": {
+    "Age at enrollment": {
+      "min": 17.0,
+      "max": 70.0
+    },
+    "Admission grade": {
+      "min": 95.0,
+      "max": 190.0
+    },
+    "Previous qualification (grade)": {
+      "min": 95.0,
+      "max": 190.0
+    },
+    "Application order": {
+      "min": 0.0,
+      "max": 9.0
+    },
+    "Daytime/evening attendance": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Displaced": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Educational special needs": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Debtor": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Tuition fees up to date": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Gender": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Scholarship holder": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Curricular units 1st sem (enrolled)": {
+      "min": 0.0,
+      "max": 26.0
+    },
+    "Curricular units 1st sem (evaluations)": {
+      "min": 0.0,
+      "max": 45.0
+    },
+    "Curricular units 1st sem (approved)": {
+      "min": 0.0,
+      "max": 26.0
+    },
+    "Curricular units 1st sem (grade)": {
+      "min": 0.0,
+      "max": 18.875
+    },
+    "Curricular units 1st sem (without evaluations)": {
+      "min": 0.0,
+      "max": 12.0
+    }
+  },
+  "random_state": 42
+}
